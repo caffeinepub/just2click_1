@@ -1,0 +1,81 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T18:18:34.252Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-17",
+        "summary": "Change the location available field in the employer registration form from a toggle switch to a text input field that allows employers to manually enter their location availability information",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/EmployerRegistrationForm.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/EmployerRegistrationForm.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Change the location available field in the worker registration form from a toggle switch to a text input field that allows workers to manually enter their location availability information",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WorkerRegistrationForm.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WorkerRegistrationForm.tsx"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Update the LinkedIn ID displayed in the Layout component footer from 'JASWANTH A.R' to '@JASWANTH A.R' to include the @ symbol prefix",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Layout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Layout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Update the backend employer profile type definition to change the locationAvailable field from a boolean to an optional text field",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Update the backend worker profile type definition to change the locationAvailable field from a boolean to an optional text field",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/EmployerRegistrationForm.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/WorkerRegistrationForm.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

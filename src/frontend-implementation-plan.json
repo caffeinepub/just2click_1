@@ -1,0 +1,54 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update location available field to text input and LinkedIn ID format",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "summary": "Change the location available field in the employer registration form from a toggle switch to a text input field that allows employers to manually enter their location availability information",
+      "acceptanceCriteria": [
+        "The location available field in EmployerRegistrationForm.tsx is rendered as a text input instead of a toggle",
+        "Employers can type free-form text describing their location availability",
+        "The field remains optional with appropriate validation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/EmployerRegistrationForm.tsx",
+          "operation": "modify",
+          "description": "Replace the locationAvailable toggle switch with a text input field using Input component from shadcn/ui. Update the form field to accept text instead of boolean, keep the field optional, and update the FormDescription to indicate employers can describe their location availability. Ensure the field is properly registered with React Hook Form and update the type assertion for the saveCallerEmployerProfile mutation to accept text for locationAvailable."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Change the location available field in the worker registration form from a toggle switch to a text input field that allows workers to manually enter their location availability information",
+      "acceptanceCriteria": [
+        "The location available field in WorkerRegistrationForm.tsx is rendered as a text input instead of a toggle",
+        "Workers can type free-form text describing their location availability",
+        "The field remains optional with appropriate validation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WorkerRegistrationForm.tsx",
+          "operation": "modify",
+          "description": "Replace the locationAvailable toggle switch with a text input field using Input component from shadcn/ui. Update the form field to accept text instead of boolean, keep the field optional, and update the FormDescription to indicate workers can describe their location availability. Ensure the field is properly registered with React Hook Form and update the type assertion for the saveCallerWorkerProfile mutation to accept text for locationAvailable."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Update the LinkedIn ID displayed in the Layout component footer from 'JASWANTH A.R' to '@JASWANTH A.R' to include the @ symbol prefix",
+      "acceptanceCriteria": [
+        "The LinkedIn ID in the Layout footer displays as '@JASWANTH A.R' with the @ symbol",
+        "The formatting is consistent with the Instagram handle format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Update the LinkedIn section in the footer to change the displayed text from 'JASWANTH A.R' to '@JASWANTH A.R' by adding the @ symbol prefix. Ensure the change is applied to the LinkedIn link or text element in the footer section to match the Instagram handle format."
+        }
+      ]
+    }
+  ]
+}

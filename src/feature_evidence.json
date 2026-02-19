@@ -1,0 +1,62 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-change-the-location-available-field-in-the-employer-registration-form-from-a-toggle-switch-to-a-text-input-field-that-allows-employers-to-manually-enter-their-location-availability-information",
+      "featureTitle": "Change the location available field in the employer registration form from a toggle switch to a text input field that allows employers to manually enter their location availability information",
+      "files": [
+        "frontend/src/components/EmployerRegistrationForm.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-change-the-location-available-field-in-the-worker-registration-form-from-a-toggle-switch-to-a-text-input-field-that-allows-workers-to-manually-enter-their-location-availability-information",
+      "featureTitle": "Change the location available field in the worker registration form from a toggle switch to a text input field that allows workers to manually enter their location availability information",
+      "files": [
+        "frontend/src/components/WorkerRegistrationForm.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-linkedin-id-displayed-in-the-layout-component-footer-from-jaswanth-a-r-to-jaswanth-a-r-to-include-the-symbol-prefix",
+      "featureTitle": "Update the LinkedIn ID displayed in the Layout component footer from 'JASWANTH A.R' to '@JASWANTH A.R' to include the @ symbol prefix",
+      "files": [
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

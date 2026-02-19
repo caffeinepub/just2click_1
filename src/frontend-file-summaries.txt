@@ -1,0 +1,23 @@
+{
+  "frontend/src/index.css": "Global styles with professional earth-tone color palette (green, orange, terracotta) using OKLCH color system for both light and dark modes, avoiding blue/purple colors.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color tokens, Poppins/Inter font families, and professional design system tokens for spacing, shadows, and border radius.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, ThemeProvider, and routes for home, login, registration, and dashboards.",
+  "frontend/src/components/Layout.tsx": "Main layout component with responsive header navigation, logo, authentication controls, mobile menu, and footer with creator information (Jaswanth A.R, Instagram @jerry.y_x, LinkedIn @JASWANTH A.R, RCET Kanyakumari, contact numbers) plus caffeine.ai attribution.",
+  "frontend/src/pages/Home.tsx": "Landing page with hero section using generated banner, features showcase, featured jobs display, and call-to-action sections.",
+  "frontend/src/pages/Login.tsx": "Login page with Internet Identity authentication, profile loading state, and conditional redirect to ProfileTypeSelector for new users.",
+  "frontend/src/components/ProfileTypeSelector.tsx": "Component allowing new authenticated users to choose between employer or worker registration paths.",
+  "frontend/src/pages/EmployerRegistration.tsx": "Employer registration page with authentication guard and EmployerRegistrationForm component.",
+  "frontend/src/pages/WorkerRegistration.tsx": "Worker registration page with authentication guard and WorkerRegistrationForm component.",
+  "frontend/src/components/EmployerRegistrationForm.tsx": "Employer registration form with company details, optional email/contact info, required district field, and location available as a text input field for describing location availability.",
+  "frontend/src/components/WorkerRegistrationForm.tsx": "Worker registration form with personal details, skills input, optional email, required district field, and location available as a text input field for describing location availability.",
+  "frontend/src/pages/EmployerDashboard.tsx": "Employer dashboard displaying company info, job posting dialog, and list of employer's posted jobs with authentication guard.",
+  "frontend/src/pages/WorkerDashboard.tsx": "Worker dashboard with enhanced null-safe job search and filtering logic that prevents errors when filtering jobs by keyword, city, and skills with proper edge case handling.",
+  "frontend/src/components/JobPostingForm.tsx": "Form component for creating job postings with title, description, skills, location fields including required district, and optional salary range fields.",
+  "frontend/src/components/JobCard.tsx": "Reusable job card component displaying job title, location, salary, skills preview, and optional action buttons.",
+  "frontend/src/components/JobSearchFilters.tsx": "Job search filter component with improved null-safe extraction of cities and skills from job listings to prevent filtering errors.",
+  "frontend/src/components/JobDetailsDialog.tsx": "Dialog component showing full job details including description, all skills, location, salary, and apply button.",
+  "frontend/src/hooks/useUserProfile.ts": "React Query hooks for fetching and saving user profiles with proper actor dependency handling to prevent modal flash.",
+  "frontend/src/hooks/useEmployerProfile.ts": "React Query hooks for employer profile operations including fetch and save mutations with cache invalidation.",
+  "frontend/src/hooks/useWorkerProfile.ts": "React Query hooks for worker profile operations including fetch and save mutations with cache invalidation.",
+  "frontend/src/hooks/useJobs.ts": "React Query hooks for job operations including fetch all jobs, filter by city/skill, and create job mutation."
+}

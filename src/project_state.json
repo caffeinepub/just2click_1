@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 13,
+  "summary": "Local job portal website called 'just2click' - similar to JustDial. Platform connects employers who post jobs with workers who search and apply for jobs. Includes registration and login for both employers and workers with phone number details.",
+  "architectural_notes": [
+    "Dual user system: employers and workers with separate registration flows",
+    "Phone number required for both user types during registration",
+    "Job posting and search functionality as core features",
+    "District field added to both employer and worker registration",
+    "Email is now optional for both user types during registration",
+    "Location available field added as optional to both employer and worker registration forms",
+    "Footer/credits section to display creator information and contact details",
+    "Footer updated with corrected Instagram handle (@jerry.y_x) and added LinkedIn profile (JASWANTH A.R)"
+  ],
+  "known_issues": [
+    "Error in findjob functionality requiring immediate fix"
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-employer-registration-form-that-captures-employer-details-including-business-name-contact-person-name-email-phone-number-and-business-address",
+      "title": "Create employer registration form that captures employer details including business name, contact person name, email, phone number, and business address",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-worker-registration-form-that-captures-worker-details-including-full-name-email-phone-number-skills-experience-and-location",
+      "title": "Create worker registration form that captures worker details including full name, email, phone number, skills/experience, and location",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-login-page-that-allows-both-employers-and-workers-to-authenticate-using-their-email-and-password",
+      "title": "Create login page that allows both employers and workers to authenticate using their email and password",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-job-posting-interface-for-employers-to-post-jobs-with-details-including-job-title-description-required-skills-location-salary-range-and-contact-information",
+      "title": "Create job posting interface for employers to post jobs with details including job title, description, required skills, location, salary range, and contact information",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-job-search-and-browsing-interface-for-workers-to-find-jobs-by-filtering-on-location-skills-or-job-title-and-allow-workers-to-view-job-details-and-apply",
+      "title": "Create job search and browsing interface for workers to find jobs by filtering on location, skills, or job title, and allow workers to view job details and apply",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-and-cohesive-visual-theme-for-the-job-portal-with-a-modern-layout-clean-typography-and-a-color-scheme-that-conveys-trust-and-accessibility-avoiding-blue-and-purple-unless-necessary",
+      "title": "Design a professional and cohesive visual theme for the job portal with a modern layout, clean typography, and a color scheme that conveys trust and accessibility, avoiding blue and purple unless necessary",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-district-field-to-the-employer-registration-form-that-captures-the-district-information-as-a-required-text-input-field",
+      "title": "Add a district field to the employer registration form that captures the district information as a required text input field",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-district-field-to-the-worker-registration-form-that-captures-the-district-information-as-a-required-text-input-field",
+      "title": "Add a district field to the worker registration form that captures the district information as a required text input field",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-email-field-optional-in-the-employer-registration-form-by-removing-required-validation-while-keeping-the-field-in-the-form",
+      "title": "Make the email field optional in the employer registration form by removing required validation while keeping the field in the form",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-make-the-email-field-optional-in-the-worker-registration-form-by-removing-required-validation-while-keeping-the-field-in-the-form",
+      "title": "Make the email field optional in the worker registration form by removing required validation while keeping the field in the form",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-error-in-the-findjobs-functionality-in-the-worker-dashboard-job-search-feature-to-ensure-jobs-can-be-searched-and-filtered-correctly-without-errors",
+      "title": "Fix the error in the FindJobs functionality in the worker dashboard job search feature to ensure jobs can be searched and filtered correctly without errors",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-optional-location-available-field-to-the-employer-registration-form-that-captures-whether-the-employer-is-available-at-the-registered-location",
+      "title": "Add an optional 'location available' field to the employer registration form that captures whether the employer is available at the registered location",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-optional-location-available-field-to-the-worker-registration-form-that-captures-whether-the-worker-is-available-at-the-registered-location",
+      "title": "Add an optional 'location available' field to the worker registration form that captures whether the worker is available at the registered location",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-footer-section-to-the-layout-component-displaying-creator-information-website-created-by-jaswanth-a-r-instagram-handle-jerry-y-x-institution-rcet-kanyakumari-india-and-contact-numbers-9597827758-9942920944",
+      "title": "Add a footer section to the Layout component displaying creator information: 'Website created by Jaswanth A.R', Instagram handle '@jerry_y.x', institution 'RCET, Kanyakumari, India', and contact numbers '9597827758, 9942920944'",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-instagram-handle-in-the-layout-component-footer-from-jerry-y-x-to-jerry-y-x",
+      "title": "Update the Instagram handle in the Layout component footer from '@jerry_y.x' to '@jerry.y_x'",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-linkedin-id-field-displaying-jaswanth-a-r-to-the-layout-component-footer-alongside-the-existing-creator-information",
+      "title": "Add a LinkedIn ID field displaying 'JASWANTH A.R' to the Layout component footer alongside the existing creator information",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-location-available-field-in-the-employer-registration-form-from-a-toggle-switch-to-a-text-input-field-that-allows-employers-to-manually-enter-their-location-availability-information",
+      "title": "Change the location available field in the employer registration form from a toggle switch to a text input field that allows employers to manually enter their location availability information",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-location-available-field-in-the-worker-registration-form-from-a-toggle-switch-to-a-text-input-field-that-allows-workers-to-manually-enter-their-location-availability-information",
+      "title": "Change the location available field in the worker registration form from a toggle switch to a text input field that allows workers to manually enter their location availability information",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-linkedin-id-displayed-in-the-layout-component-footer-from-jaswanth-a-r-to-jaswanth-a-r-to-include-the-symbol-prefix",
+      "title": "Update the LinkedIn ID displayed in the Layout component footer from 'JASWANTH A.R' to '@JASWANTH A.R' to include the @ symbol prefix",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Employer registration with phone number and details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Worker registration with phone number and details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Login page for employers and workers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Employers can post jobs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Workers can search and apply for jobs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add district field to employer and worker registration forms",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Make email optional in employer and worker registration forms",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add optional location available field to employer registration form",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add optional location available field to worker registration form",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add footer/credits section with creator information: Jaswanth A.R, Instagram @jerry_y.x, RCET Kanyakumari, contact numbers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Update Instagram handle to @jerry.y_x and add LinkedIn ID as JASWANTH A.R in footer",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Change location available field to allow manual data entry instead of link in employer registration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Change location available field to allow manual data entry instead of link in worker registration",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Update LinkedIn ID format to @JASWANTH A.R in footer",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Update the backend employer profile type definition to change the locationAvailable field from a boolean to an optional text field",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Update the backend worker profile type definition to change the locationAvailable field from a boolean to an optional text field",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "just2click",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,109 @@
+{
+  "kind": "build_request",
+  "title": "Update location available field to text input and LinkedIn ID format",
+  "projectName": "just2click",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "text": "Change the location available field in the employer registration form from a toggle switch to a text input field that allows employers to manually enter their location availability information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "in employers and workers registrations change the location available like they entering there data not link it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The location available field in EmployerRegistrationForm.tsx is rendered as a text input instead of a toggle",
+        "Employers can type free-form text describing their location availability",
+        "The field remains optional with appropriate validation"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Change the location available field in the worker registration form from a toggle switch to a text input field that allows workers to manually enter their location availability information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "in employers and workers registrations change the location available like they entering there data not link it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The location available field in WorkerRegistrationForm.tsx is rendered as a text input instead of a toggle",
+        "Workers can type free-form text describing their location availability",
+        "The field remains optional with appropriate validation"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Update the LinkedIn ID displayed in the Layout component footer from 'JASWANTH A.R' to '@JASWANTH A.R' to include the @ symbol prefix",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "change LinkedIn id as @JASWANTH A.R"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The LinkedIn ID in the Layout footer displays as '@JASWANTH A.R' with the @ symbol",
+        "The formatting is consistent with the Instagram handle format"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Update the backend employer profile type definition to change the locationAvailable field from a boolean to an optional text field",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "in employers and workers registrations change the location available like they entering there data not link it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The EmployerProfile type in main.mo has locationAvailable as an optional Text field instead of Bool",
+        "Profile save and retrieval operations handle the text-based location availability data correctly"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Update the backend worker profile type definition to change the locationAvailable field from a boolean to an optional text field",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "in employers and workers registrations change the location available like they entering there data not link it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The WorkerProfile type in main.mo has locationAvailable as an optional Text field instead of Bool",
+        "Profile save and retrieval operations handle the text-based location availability data correctly"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the optional nature of the location available field",
+    "Do not modify the Internet Identity authentication flow",
+    "Preserve existing profile data structure for other fields"
+  ],
+  "nonGoals": [
+    "Adding validation rules for the location available text input format",
+    "Changing any other footer information besides the LinkedIn ID",
+    "Modifying the toggle functionality elsewhere in the application"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
